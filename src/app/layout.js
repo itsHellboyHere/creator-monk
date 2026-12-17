@@ -14,6 +14,7 @@ import {
   JsonLd,
 } from "./lib/seo";
 import Chat from "./components/Chat";
+import OfferModal from "./components/OfferModal";
 
 const body = Instrument_Sans({
   subsets: ["latin"],
@@ -99,6 +100,7 @@ export default function RootLayout({ children }) {
         {children}
         <Footer />
          <Chat />
+        <OfferModal />
       </body>
     </html>
   );
