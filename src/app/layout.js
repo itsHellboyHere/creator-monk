@@ -13,7 +13,9 @@ import {
   localBusinessSchema,
   JsonLd,
 } from "./lib/seo";
-import Chat from "./components/Chat";
+// Chat bot hidden: its EC2 backend (api.creatormonk.in) is being shut down.
+// To bring it back, uncomment this import and <Chat /> below.
+// import Chat from "./components/Chat";
 import OfferModal from "./components/OfferModal";
 
 const body = Instrument_Sans({
@@ -99,7 +101,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         {children}
         <Footer />
-         <Chat />
+        {/* <Chat /> */}
         <OfferModal />
       </body>
     </html>
