@@ -102,7 +102,7 @@ export default function RootLayout({ children }) {
         {children}
         <Footer />
         {/* <Chat /> */}
-        <OfferModal />
+        {/* <OfferModal /> */}
       </body>
     </html>
   );
